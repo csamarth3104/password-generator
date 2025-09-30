@@ -7,6 +7,12 @@ body{
     background-color: #021925;
      font-family: "Montserrat", sans-serif;
 
+}@media  screen and  (max-width: 380px){
+
+    body{
+        margin-left: 1rem;
+    }
+    
 }
 main{
     display: flex;
@@ -68,4 +74,5 @@ main{
 .alert{
     color: red;
     font-size: large;
+
 }
